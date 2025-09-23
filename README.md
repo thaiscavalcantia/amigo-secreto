@@ -1,37 +1,43 @@
-# 🎁 Amigo Secreto (Console)
+# Projeto Amigo Secreto
 
-Projeto simples em **JavaScript** para treinar lógica de programação.
+Projeto em JavaScript para treinar lógica de programação.
 
 ---
 
 ## Funcionalidades
 - Adicionar amigos a uma lista
 - Mostrar a lista no console
-- Sortear um amigo secreto de forma aleatória
+- Sortear um amigo secreto aleatoriamente
 - Validar entradas (não permite nome vazio)
 
 ---
 
-## Exemplo de uso
+## Uso
 
-> Aqui mostramos como utilizar as funções do programa no console.  
-> Observação: o `js` após as três crases é apenas para **formatar o código como JavaScript** no GitHub (cores e melhor leitura). Não faz parte do código que você executa.
+### Adicionar nomes
+```javascript
+adicionar("Ana");
+adicionar("Carlos");
+adicionar("Beatriz");
 
-```js
-// Adiciona nomes à lista
-adicionar("Ana");      // Adiciona Ana
-adicionar("Carlos");   // Adiciona Carlos
-adicionar("Beatriz");  // Adiciona Beatriz
+Mostrar a lista
 
-// Mostra todos os nomes adicionados
 mostrarLista();
-// Saída esperada no console:
-// Lista de amigos:
+// Saída esperada:
 // 1 - Ana
 // 2 - Carlos
 // 3 - Beatriz
 
-// Sorteia um amigo secreto aleatoriamente
+Sortear amigo secreto
+
 sortear();
-// Saída esperada no console (exemplo):
+// Saída esperada (exemplo):
 // O amigo secreto é: Carlos
+
+Observações
+
+    Todas as funções são chamadas pelo console.
+
+    A lista de amigos é armazenada em um array.
+
+    O sorteio é feito usando Math.random().
